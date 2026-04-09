@@ -1,0 +1,57 @@
+{
+  "name": "wxapkg-tool",
+  "version": "1.0.0",
+  "description": "微信小程序 wxapkg 解密解包工具",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.wxapkg.unpacker",
+    "productName": "wxapkg解密工具",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**",
+      "renderer/**"
+    ],
+    "extraResources": [
+      {
+        "from": "../wxappUnpacker",
+        "to": "wxappUnpacker",
+        "filter": [
+          "**/*",
+          "!.git"
+        ]
+      }
+    ],
+    "mac": {
+      "target": "dmg",
+      "icon": "build/icon/logo.png",
+      "identity": null,
+      "extraResources": [
+        {
+          "from": "build/node-mac",
+          "to": "node",
+          "filter": ["**/*"]
+        }
+      ]
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon/logo.png",
+      "extraResources": [
+        {
+          "from": "build/node-win",
+          "to": "node",
+          "filter": ["**/*"]
+        }
+      ]
+    }
+  }
+}

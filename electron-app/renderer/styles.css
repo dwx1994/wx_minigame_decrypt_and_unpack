@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 14px;
+  background: #1e1e2e;
+  color: #cdd6f4;
+  padding: 24px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #cba6f7;
+  letter-spacing: 0.5px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  color: #a6adc8;
+  font-size: 13px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px 12px;
+  background: #313244;
+  border: 1px solid #45475a;
+  border-radius: 6px;
+  color: #cdd6f4;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+input[type="text"]:focus {
+  border-color: #cba6f7;
+}
+
+input[readonly] {
+  cursor: default;
+}
+
+.path-row {
+  display: flex;
+  gap: 8px;
+}
+
+.path-row input {
+  flex: 1;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid #45475a;
+  border-radius: 6px;
+  background: #313244;
+  color: #cdd6f4;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+button:hover:not(:disabled) {
+  background: #45475a;
+  border-color: #6c7086;
+}
+
+button.primary {
+  background: #cba6f7;
+  border-color: #cba6f7;
+  color: #1e1e2e;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 28px;
+}
+
+button.primary:hover:not(:disabled) {
+  background: #b4befe;
+  border-color: #b4befe;
+}
+
+button.primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.small {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.actions {
+  margin: 24px 0 0;
+}
+
+.log-section {
+  margin-top: 24px;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  color: #a6adc8;
+  font-size: 13px;
+}
+
+.log-output {
+  background: #181825;
+  border: 1px solid #313244;
+  border-radius: 6px;
+  padding: 12px;
+  height: 220px;
+  overflow-y: auto;
+  font-family: 'SF Mono', 'Cascadia Code', monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #a6e3a1;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.result-section {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#result-message {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#result-message.success { color: #a6e3a1; }
+#result-message.error   { color: #f38ba8; }
+
+.hidden { display: none !important; }

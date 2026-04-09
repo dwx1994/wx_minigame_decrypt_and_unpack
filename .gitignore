@@ -1,0 +1,9 @@
+/library/
+/temp/
+/local/
+/build/
+.claude/
+/electron-app/build/
+/electron-app/dist/
+/electron-app/node_modules/
+/wxappUnpacker/node_modules/

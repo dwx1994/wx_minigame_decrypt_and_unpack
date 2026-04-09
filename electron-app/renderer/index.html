@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+  <title>wxapkg 解密解包工具</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>wxapkg 解密解包工具</h1>
+
+    <div class="form-group">
+      <label for="wxid">小程序 wxid</label>
+      <input id="wxid" type="text" placeholder="例如：wx1234567890abcdef" spellcheck="false" />
+    </div>
+
+    <div class="form-group">
+      <label for="input-dir">wxapkg 所在目录</label>
+      <div class="path-row">
+        <input id="input-dir" type="text" placeholder="点击右侧按钮选择目录" readonly />
+        <button id="btn-pick-input">选择</button>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="res-dir">输出目录（res）</label>
+      <div class="path-row">
+        <input id="res-dir" type="text" placeholder="点击右侧按钮选择目录" readonly />
+        <button id="btn-pick-res">选择</button>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="btn-start" class="primary" disabled>开始解密解包</button>
+    </div>
+
+    <div id="log-section" class="log-section hidden">
+      <div class="log-header">
+        <span>运行日志</span>
+        <button id="btn-clear-log" class="small">清空</button>
+      </div>
+      <div id="log-output" class="log-output"></div>
+    </div>
+
+    <div id="result-section" class="result-section hidden">
+      <div id="result-message"></div>
+      <button id="btn-show-in-finder" class="small">在访达中显示结果</button>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
